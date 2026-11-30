@@ -58,3 +58,17 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIjEy576O5Zu9MSIsDQogICJhZGQiOiAiY29yZS5z
 vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIjEy576O5Zu9MiIsDQogICJhZGQiOiAiY29yZS5zeXN0bXNlcnZpY2UuY29tIiwNCiAgInBvcnQiOiAiODQ0MyIsDQogICJpZCI6ICJiZTQ4ZDY2Yi0wZjQ2LTRjMDUtYmU4Yi0yZGZkN2M3YmUwYTciLA0KICAiYWlkIjogIjAiLA0KICAibmV0IjogIndzIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogImNvcmUuc3lzdG1zZXJ2aWNlLmNvbSIsDQogICJwYXRoIjogIi93cyIsDQogICJ0bHMiOiAidGxzIg0KfQ==
 vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIjEz576O5Zu9MyIsDQogICJhZGQiOiAiZWRnZS5zeXN0bXNlcnZpY2UuY29tIiwNCiAgInBvcnQiOiAiMjA1MyIsDQogICJpZCI6ICJiMjBmYjlmYi0yOGViLTQ4OWQtYWQwZC02ZTIzYmQ1NGU2MzIiLA0KICAiYWlkIjogIjAiLA0KICAibmV0IjogIndzIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogImVkZ2Uuc3lzdG1zZXJ2aWNlLmNvbSIsDQogICJwYXRoIjogIi93cyIsDQogICJ0bHMiOiAidGxzIg0KfQ==
 vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIjEz576O5Zu9NCIsDQogICJhZGQiOiAiZWRnZS5zeXN0bXNlcnZpY2UuY29tIiwNCiAgInBvcnQiOiAiMjA4MyIsDQogICJpZCI6ICJiMjBmYjlmYi0yOGViLTQ4OWQtYWQwZC02ZTIzYmQ1NGU2MzIiLA0KICAiYWlkIjogIjAiLA0KICAibmV0IjogIndzIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogImVkZ2Uuc3lzdG1zZXJ2aWNlLmNvbSIsDQogICJwYXRoIjogIi93cyIsDQogICJ0bHMiOiAidGxzIg0KfQ==
+4安卓clash1130TRO
+trojan://411ddf1o35hdin25@flux.systmservice.com:49865?peer=flux.systmservice.com&alpn=h2,http/1.1&fingerprint=chrome#4TRO1
+trojan://411ddf1o35hdin25@flux.systmservice.com:28669?peer=flux.systmservice.com&alpn=h2,http/1.1&fingerprint=chrome#TRO2
+trojan://411ddf1o35hdin25@flux.systmservice.com:37464?peer=flux.systmservice.com&alpn=h2,http/1.1&fingerprint=chrome#TRO3
+trojan://411ddf1o35hdin25@flux.systmservice.com:32390?peer=flux.systmservice.com&alpn=h2,http/1.1&fingerprint=chrome#TRO4
+trojan://411ddf1o35hdin25@flux.systmservice.com:13905?peer=flux.systmservice.com&alpn=h2,http/1.1&fingerprint=chrome#TRO5
+trojan://411ddf1o35hdin25@flux.systmservice.com:13020?peer=flux.systmservice.com&alpn=h2,http/1.1&fingerprint=chrome#TRO6
+trojan://411ddf1o35hdin25@flux.systmservice.com:12029?peer=flux.systmservice.com&alpn=h2,http/1.1&fingerprint=chrome#TRO7
+trojan://411ddf1o35hdin25@flux.systmservice.com:45916?peer=flux.systmservice.com&alpn=h2,http/1.1&fingerprint=chrome#TRO8
+trojan://411ddf1o35hdin25@flux.systmservice.com:48200?peer=flux.systmservice.com&alpn=h2,http/1.1&fingerprint=chrome#TRO9
+trojan://411ddf1o35hdin25@flux.systmservice.com:39168?peer=flux.systmservice.com&alpn=h2,http/1.1&fingerprint=chrome#TRO10
+trojan://411ddf1o35hdin25@flux.systmservice.com:32217?peer=flux.systmservice.com&alpn=h2,http/1.1&fingerprint=chrome#TRO11
+trojan://411ddf1o35hdin25@flux.systmservice.com:50791?peer=flux.systmservice.com&alpn=h2,http/1.1&fingerprint=chrome#TRO12
+trojan://411ddf1o35hdin25@flux.systmservice.com:31467?peer=flux.systmservice.com&alpn=h2,http/1.1&fingerprint=chrome#TRO13
